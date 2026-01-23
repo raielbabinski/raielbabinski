@@ -4,7 +4,6 @@
 
 Atualmente, estou focado em transformar dados brutos em insights acionáveis através de arquiteturas modernas em nuvem. No meu tempo livre, estudo **Perspectivismo em IA**.
 
----
 ## Stack
 
 - **Linguagens:** Python, SQL.
