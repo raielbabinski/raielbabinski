@@ -5,20 +5,36 @@
 Atualmente, estou focado em transformar dados brutos em insights acionáveis através de arquiteturas modernas em nuvem. No meu tempo livre, estudo **Perspectivismo em IA**.
 
 ---
+## Stack
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white) 
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white) ![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apache-spark&logoColor=white) ![Glue](https://img.shields.io/badge/AWS_Glue-FF9900?style=flat-square&logo=amazon-aws&logoColor=white) 
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) 
-![ML](https://img.shields.io/badge/Machine_Learning-FF6F00?style=flat-square&logo=google-cloud&logoColor=white) ![Scikit-Learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=flat-square&logo=scikit-learn&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
----
+- **Linguagens:** Python, SQL.
+- **Cloud & Big Data:** AWS, Pyspark.  
+- **DevOps:** Git, GitHub, Docker.
+- **Data Science:** Pandas, Scikit-Learn.
+
+<div style="display: inline_block"><br>
+  <img align="center" alt="Python" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" />
+  <img align="center" alt="SQL" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" />
+  <img align="center" alt="AWS" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" />
+  <img align="center" alt="PySpark" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apachespark/apachespark-original.svg" />
+  <img align="center" alt="Docker" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" />
+  <img align="center" alt="Git" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" />
+  <img align="center" alt="Pandas" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" />
+  <img align="center" alt="Scikit-Learn" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" />
+</div>
 
 ## Projeto em Destaque
 
-### 🎬 [Movies Analysis Pipeline]()
+### 🎬 [Movies Analysis Pipeline](https://github.com/raielbabinski/Data-Pipeline-Movies-AWS)
 **Arquitetura de Dados End-to-End na AWS**
 * **O que faz:** Ingestão automática de dados de cinema simulando um ambiente de produção.
 * **Stack:** Ingestão com **Lambda**, Data Lake no **S3** (Bronze, Silver, Gold) e processamento massivo com **PySpark (AWS Glue)**.
 * **Impacto:** Demonstra domínio em arquitetura de camadas e transformação de dados em escala.
+
+## Vamos conversar?
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/raielbabinski)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:raiel10vitor@gmail.com)
 
 ---
 
@@ -30,7 +46,3 @@ Atualmente, estou focado em transformar dados brutos em insights acionáveis atr
 
 
 ---
-
-## Vamos conectar?
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/raielbabinski)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:raiel10vitor@gmail.com)
