@@ -1,9 +1,9 @@
 name: Generate Pacman (Snake) Graph
 
 on:
-  # Executa automaticamente a cada 24 horas
+  # Executa automaticamente a cada 24 horas (meia-noite)
   schedule:
-    - cron: "0 */24 * * *" 
+    - cron: "0 0 * * *" 
   
   # Permite execução manual na aba Actions
   workflow_dispatch:
